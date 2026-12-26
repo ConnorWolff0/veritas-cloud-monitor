@@ -8,8 +8,8 @@
     },
     "www.theveritassearch.com": {
       "dns": [
-        "66.33.60.194",
-        "76.76.21.93"
+        "66.33.60.34",
+        "76.76.21.164"
       ],
       "tls_cert_sha256": "f503aaed81da446c3c953562f4e13f8a5a1a3acc4160f5c55c0a4d1610c3a89c"
     }
@@ -365,8 +365,8 @@
       ],
       "requested_url": "https://www.theveritassearch.com/tracker",
       "screenshot": {
-        "bytes": 429248,
-        "sha256": "812e9c1c24ab9162e952f3e3343f179938efbf2fce1fc778c7dfb50aec0f0ce2",
+        "bytes": 449186,
+        "sha256": "7ed53b93c51843bb166b4afdfaf60d351376ff58fe72b5c7586dba0b789400dc",
         "stable": true
       },
       "status": 200
@@ -691,7 +691,7 @@
       "url": "https://theveritassearch.com/wp-sitemap.xml"
     },
     "GET https://www.googletagmanager.com/gtag/js?id=G-N8C2G3ZXWS": {
-      "body_sha256": "b081433558eb2642365aab7f0ed38bab1c3eb594d04a917835e1d7d76a745227",
+      "body_sha256": "3158e789f0de7c5416d60838b69e0c8761a72c0b225ec685d7048496dba23ec4",
       "bytes": 552077,
       "headers": {
         "access-control-allow-credentials": "true",
@@ -700,7 +700,7 @@
         "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
         "cache-control": "private, max-age=900",
         "content-encoding": "zstd",
-        "content-length": "185084",
+        "content-length": "185093",
         "content-type": "application/javascript; charset=UTF-8",
         "cross-origin-resource-policy": "cross-origin",
         "server": "Google Tag Manager",
@@ -711,25 +711,6 @@
       "method": "GET",
       "status": 200,
       "url": "https://www.googletagmanager.com/gtag/js?id=G-N8C2G3ZXWS"
-    },
-    "GET https://www.googletagmanager.com/td?id=G-N8C2G3ZXWS&v=3&t=t&pid=50249853&gtm=45je6cg1h1v9198626248za200zd9198626248xf1&seq=1&exp=115616985~115938466~115938468~120213116~120385423~124411063~125040403~125040411&dl=www.theveritassearch.com%2Fhints&tdp=G-N8C2G3ZXWS;198626248;0;0;0&frm=0&rtg=198626248&slo=0&hlo=0&lst=3&bt=0&ct=3&z=0": {
-      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "bytes": 0,
-      "headers": {
-        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
-        "cache-control": "no-cache, no-store, must-revalidate",
-        "content-length": "0",
-        "content-security-policy-report-only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ascnsrsgtc:43:0",
-        "content-type": "text/plain",
-        "cross-origin-opener-policy-report-only": "same-origin; report-to=ascnsrsgtc:43:0",
-        "cross-origin-resource-policy": "cross-origin",
-        "pragma": "no-cache",
-        "server": "Golfe2"
-      },
-      "kind": "image",
-      "method": "GET",
-      "status": 204,
-      "url": "https://www.googletagmanager.com/td?id=G-N8C2G3ZXWS&v=3&t=t&pid=50249853&gtm=45je6cg1h1v9198626248za200zd9198626248xf1&seq=1&exp=115616985~115938466~115938468~120213116~120385423~124411063~125040403~125040411&dl=www.theveritassearch.com%2Fhints&tdp=G-N8C2G3ZXWS;198626248;0;0;0&frm=0&rtg=198626248&slo=0&hlo=0&lst=3&bt=0&ct=3&z=0"
     },
     "GET https://www.theveritassearch.com/": {
       "body_sha256": "c68d9f743c95c9d3fc5164a66079e4a570345bc8dae700830cccccbd84e82be2",
@@ -1874,7 +1855,7 @@
       "status": 404,
       "url": "https://www.theveritassearch.com/wp-sitemap.xml"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261328181&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=0&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=353": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285109758&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~119404697~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=0&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=460": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1893,9 +1874,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261328181&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=0&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=353"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285109758&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~119404697~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=0&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=460"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261345148&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=270": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285115010&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124411062~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Frewards&dt=Rewards%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=207": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1914,9 +1895,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261345148&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=270"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285115010&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124411062~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Frewards&dt=Rewards%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=207"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261346627&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~124411063~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=175": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285116823&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fguidelines&dt=Guidelines%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=224": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1935,9 +1916,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261346627&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=17&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385423~124411063~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=175"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285116823&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=4&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fguidelines&dt=Guidelines%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=224"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261348096&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411063~124896445~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=231": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285120073&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=254": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1956,9 +1937,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261348096&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=14&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411063~124896445~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=231"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285120073&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=16&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=254"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261350993&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=172": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285121477&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124896446~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=250": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1977,9 +1958,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261350993&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385422~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=172"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285121477&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124896446~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=250"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261352422&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~119404696~120213116~120385422~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_ee=1&tfd=5631": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285122857&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=263": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -1998,9 +1979,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261352422&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~119404696~120213116~120385422~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2F&dt=The%20Veritas%20Search&en=page_view&_ee=1&tfd=5631"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285122857&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~124896445~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=263"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261363857&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119404697~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fguidelines&dt=Guidelines%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=154": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285124219&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~119404697~120213116~120385422~124325908~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport&dt=Support%20Us%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=217": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -2019,9 +2000,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261363857&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119404697~120213116~120385423~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fguidelines&dt=Guidelines%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=154"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285124219&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~119404697~120213116~120385422~124325908~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport&dt=Support%20Us%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=217"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261368552&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411064~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=321": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285125598&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=206": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -2040,9 +2021,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261368552&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124411064~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=321"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285125598&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=206"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261370099&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=263": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285137154&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=220": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -2061,9 +2042,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261370099&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=9&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119404697~120213116~120385422~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=263"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285137154&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=13&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~120213116~120385422~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Ftracker&dt=Tracker%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=220"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261371547&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=169": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285138503&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~124411062~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=142": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -2082,9 +2063,9 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261371547&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~120213116~120385423~124896444~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=169"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285138503&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385422~124411062~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fhints&dt=Hints%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=142"
     },
-    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261374478&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119793973~120213116~120385422~124896445~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=214": {
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285139845&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=137": {
       "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "headers": {
@@ -2103,7 +2084,28 @@
       "kind": "fetch",
       "method": "POST",
       "status": 204,
-      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1h1v9198626248za208zd9198626248xf1&_p=1798261374478&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=438615670.1798261328&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~119793973~120213116~120385422~124896445~125040403~125040411&sid=1798261328&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&_et=1&tfd=214"
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285139845&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=3&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938469~120213116~120385423~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Farchive&dt=The%20Archives%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=137"
+    },
+    "POST https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285142568&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118012009~120213116~120385423~124896446~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=167": {
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "headers": {
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://www.theveritassearch.com",
+        "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000",
+        "cache-control": "no-cache, no-store, must-revalidate",
+        "content-length": "0",
+        "content-security-policy-report-only": "script-src 'none'; form-action 'none'; frame-src 'none'; report-uri https://csp.withgoogle.com/csp/scaffolding/ascnsrsggc:156:0",
+        "content-type": "text/plain",
+        "cross-origin-opener-policy-report-only": "same-origin; report-to=ascnsrsggc:156:0",
+        "cross-origin-resource-policy": "cross-origin",
+        "pragma": "no-cache",
+        "server": "Golfe2"
+      },
+      "kind": "fetch",
+      "method": "POST",
+      "status": 204,
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-N8C2G3ZXWS&gtm=45je6cg1v9198626248za208zd9198626248xf1&_p=1798285142568&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&cid=2054597775.1798285110&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x1000&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~118012009~120213116~120385423~124896446~125040403~125040411&sid=1798285109&sct=1&seg=1&dl=https%3A%2F%2Fwww.theveritassearch.com%2Fsupport-us&dt=Page%20Not%20Found%20%7C%20The%20Veritas%20Search&en=page_view&_ee=1&tfd=167"
     }
   },
   "schema": 6
